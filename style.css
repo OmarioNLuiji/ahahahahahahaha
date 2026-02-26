@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  background: #0078d7;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bsod {
+  width: 70%;
+}
+
+h1 {
+  font-size: 100px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-weight: normal;
+}
+
+.percent, .error, .ip, .camera {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.terminal {
+  margin-top: 25px;
+  font-family: Consolas, monospace;
+  font-size: 16px;
+  white-space: pre-line;
+}
